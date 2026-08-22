@@ -1,0 +1,12 @@
+{
+  "name": "Mimi — AI Pet",
+  "short_name": "Mimi",
+  "description": "Mimi — Twój cyfrowy pet AI 🌸",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120f18",
+  "theme_color": "#17131f",
+  "orientation": "portrait",
+  "lang": "pl",
+  "icons": []
+}
