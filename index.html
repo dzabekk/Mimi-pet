@@ -1,1 +1,298 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
 
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  >
+
+  <meta
+    name="theme-color"
+    content="#17131f"
+  >
+
+  <meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+  >
+
+  <meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="black-translucent"
+  >
+
+  <title>Mimi 🌸</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+<body>
+
+  <main class="app">
+
+    <!-- =================================================
+         HEADER
+         ================================================= -->
+
+    <header class="top-bar">
+
+      <div class="mimi-name">
+        <span class="status-dot"></span>
+        Mimi
+      </div>
+
+      <button
+        class="settings-button"
+        id="settingsButton"
+        aria-label="Ustawienia"
+      >
+        ⚙️
+      </button>
+
+    </header>
+
+
+    <!-- =================================================
+         PET AREA
+         ================================================= -->
+
+    <section class="pet-area">
+
+      <div
+        class="pet-glow"
+        id="petGlow"
+      ></div>
+
+      <div
+        class="pet"
+        id="pet"
+      >
+
+        <div class="ear left-ear"></div>
+        <div class="ear right-ear"></div>
+
+        <div class="head">
+
+          <div class="hair"></div>
+
+          <div class="face">
+
+            <div class="eye left-eye">
+              <div class="eye-shine"></div>
+            </div>
+
+            <div class="eye right-eye">
+              <div class="eye-shine"></div>
+            </div>
+
+            <div class="blush left-blush"></div>
+            <div class="blush right-blush"></div>
+
+            <div class="mouth">
+              ˘ᴗ˘
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="body">
+
+          <div class="body-heart">
+            ♥
+          </div>
+
+        </div>
+
+      </div>
+
+      <div
+        class="pet-shadow"
+        id="petShadow"
+      ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         SPEECH
+         ================================================= -->
+
+    <section class="speech-area">
+
+      <div
+        class="speech-bubble"
+        id="speechBubble"
+      >
+        Hej! To ja, Mimi! 🌸
+      </div>
+
+      <div
+        class="mood-label"
+        id="moodLabel"
+      >
+        spokojna
+      </div>
+
+    </section>
+
+
+    <!-- =================================================
+         STATS
+         ================================================= -->
+
+    <section class="stats">
+
+      <div class="stat">
+
+        <div class="stat-top">
+          <span>😊</span>
+          <span>szczęście</span>
+          <strong id="happinessValue">
+            70
+          </strong>
+        </div>
+
+        <div class="bar">
+          <div
+            class="bar-fill happiness"
+            id="happinessBar"
+          ></div>
+        </div>
+
+      </div>
+
+
+      <div class="stat">
+
+        <div class="stat-top">
+          <span>⚡</span>
+          <span>energia</span>
+          <strong id="energyValue">
+            80
+          </strong>
+        </div>
+
+        <div class="bar">
+          <div
+            class="bar-fill energy"
+            id="energyBar"
+          ></div>
+        </div>
+
+      </div>
+
+
+      <div class="stat">
+
+        <div class="stat-top">
+          <span>💕</span>
+          <span>przywiązanie</span>
+          <strong id="affectionValue">
+            60
+          </strong>
+        </div>
+
+        <div class="bar">
+          <div
+            class="bar-fill affection"
+            id="affectionBar"
+          ></div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================================
+         QUICK ACTIONS
+         ================================================= -->
+
+    <section class="quick-actions">
+
+      <button
+        class="quick-button"
+        id="petButton"
+      >
+        🐾
+        <span>Pogłaszcz</span>
+      </button>
+
+      <button
+        class="quick-button"
+        id="playButton"
+      >
+        🎀
+        <span>Zabawa</span>
+      </button>
+
+      <button
+        class="quick-button"
+        id="talkButton"
+      >
+        💬
+        <span>Rozmowa</span>
+      </button>
+
+    </section>
+
+
+    <!-- =================================================
+         CHAT
+         ================================================= -->
+
+    <section
+      class="chat"
+      id="chat"
+    >
+
+      <div
+        class="messages"
+        id="messages"
+      >
+
+        <div class="message mimi-message">
+          Hej! 🌸
+          <br>
+          Jestem Mimi.
+        </div>
+
+      </div>
+
+
+      <form
+        class="chat-form"
+        id="chatForm"
+      >
+
+        <input
+          id="messageInput"
+          type="text"
+          autocomplete="off"
+          placeholder="Napisz do Mimi..."
+        >
+
+        <button
+          type="submit"
+          aria-label="Wyślij"
+        >
+          ➤
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
