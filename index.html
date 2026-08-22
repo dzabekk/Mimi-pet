@@ -23,8 +23,25 @@
     content="black-translucent"
   >
 
+  <meta
+    name="apple-mobile-web-app-title"
+    content="Mimi"
+  >
+
+  <meta
+    name="mobile-web-app-capable"
+    content="yes"
+  >
+
   <title>Mimi 🌸</title>
 
+  <!-- PWA -->
+  <link
+    rel="manifest"
+    href="manifest.json"
+  >
+
+  <!-- Styles -->
   <link
     rel="stylesheet"
     href="style.css"
@@ -153,6 +170,7 @@
         <div class="stat-top">
           <span>😊</span>
           <span>szczęście</span>
+
           <strong id="happinessValue">
             70
           </strong>
@@ -173,6 +191,7 @@
         <div class="stat-top">
           <span>⚡</span>
           <span>energia</span>
+
           <strong id="energyValue">
             80
           </strong>
@@ -193,6 +212,7 @@
         <div class="stat-top">
           <span>💕</span>
           <span>przywiązanie</span>
+
           <strong id="affectionValue">
             60
           </strong>
@@ -219,22 +239,27 @@
       <button
         class="quick-button"
         id="petButton"
+        type="button"
       >
         🐾
         <span>Pogłaszcz</span>
       </button>
 
+
       <button
         class="quick-button"
         id="playButton"
+        type="button"
       >
         🎀
         <span>Zabawa</span>
       </button>
 
+
       <button
         class="quick-button"
         id="talkButton"
+        type="button"
       >
         💬
         <span>Rozmowa</span>
@@ -292,6 +317,7 @@
   </main>
 
 
+  <!-- JavaScript -->
   <script src="app.js"></script>
 
 </body>
